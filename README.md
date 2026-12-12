@@ -15,6 +15,14 @@
 | `⌃⌥L` | 锁定或解锁 |
 | `⌃⌥S` | 切换样式 |
 
+## 下载安装
+
+1. 到 [Releases](https://github.com/gaoxiaowei2117/SubVeil/releases/latest) 下载 `SubVeil.zip` 并解压
+2. 把 `SubVeil.app` 拖进“应用程序”文件夹，双击打开
+3. 应用没有经过苹果公证，第一次打开会被系统拦下。到“系统设置 → 隐私与安全性”，在页面下方点“仍要打开”
+
+需要 macOS 12 或更高版本，支持 Apple 芯片和 Intel。
+
 ## 编译
 
 需要 macOS 和 Xcode 命令行工具（`xcode-select --install`）。
@@ -24,4 +32,4 @@
 open SubVeil.app
 ```
 
-目前在 macOS 26（Apple 芯片）上测试过。
+目前只在 macOS 26（Apple 芯片）上实际测试过。
