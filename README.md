@@ -33,3 +33,20 @@ open SubVeil.app
 ```
 
 目前只在 macOS 26（Apple 芯片）上实际测试过。
+
+## Linux 版
+
+在 Ubuntu 26.04（GNOME Wayland）上开发，代码在 `linux/`，使用系统自带的 Python 和 GTK 3。
+
+```bash
+linux/subveil.py          # 直接运行
+linux/install.py          # 安装到当前用户，并绑定全局快捷键
+linux/install.py --uninstall
+```
+
+和 macOS 版的区别：
+
+- 快捷键是 `Ctrl+Alt+H / L / S`，由 `install.py` 写入 GNOME 自定义快捷键
+- 只有纯黑和半透明两种样式，GNOME 不支持应用做毛玻璃
+- 右键遮挡条打开菜单；锁定后用快捷键解锁
+- 托盘图标是可选的：`sudo apt install gir1.2-ayatanaappindicator3-0.1`
